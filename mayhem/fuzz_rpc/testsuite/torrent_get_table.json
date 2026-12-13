@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","method":"torrent_get","params":{"format":"table","ids":[1,"recently_active"],"fields":["id","name","error_string","eta","files"]},"id":4}

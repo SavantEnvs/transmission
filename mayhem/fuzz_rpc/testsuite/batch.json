@@ -1,0 +1,1 @@
+[{"jsonrpc":"2.0","method":"group_get","id":7},{"jsonrpc":"2.0","method":"free_space","params":{"path":"/"},"id":8},{"jsonrpc":"2.0","method":"nope","id":9},{"jsonrpc":"2.0","method":"session_get"}]

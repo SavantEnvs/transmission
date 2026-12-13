@@ -1,0 +1,6 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git and submodules, minus local build output.
+/mayhem/build-fuzz/
+/mayhem/build-tests/
+/build/
+/fuzz_*
+/ctrf-report.json
