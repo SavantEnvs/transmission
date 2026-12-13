@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","method":"torrent_get","params":{"fields":["id","name","hash_string","files","file_stats","trackers","tracker_stats","peers","pieces","wanted","priorities","status","total_size","percent_done","labels","magnet_link"]},"id":3}

@@ -1,0 +1,4 @@
+https://a.example.com/announce
+https://b.example.com/announce
+
+udp://c.example.org:80/announce

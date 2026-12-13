@@ -1,0 +1,9 @@
+project: savantenvs/transmission
+target: fuzz_variant_benc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_variant_benc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_variant_benc
+    libfuzzer: true
+    timeout: 10
